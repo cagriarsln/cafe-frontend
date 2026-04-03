@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetra Roasting Co.</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Promotion Bar -->
+    <div class="promotion-bar text-center p-2 text-white">
+        <span class="text-uppercase fw-semibold" style="font-size: 0.8rem; letter-spacing: 1px;">1250₺ ve üzeri ücretsiz kargo!</span>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top py-3">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold fs-4 text-dark" href="#" style="letter-spacing: 2px;">TETRA ROASTING CO.</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold text-uppercase" href="#">Jurnal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold text-uppercase" href="#">Dükkan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold text-uppercase" href="#">Kafeler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold text-uppercase" href="#">Toptan Alım</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="d-none d-lg-flex gap-3 align-items-center">
+                <a href="#" class="text-dark"><i class="bi bi-search fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-person fs-5"></i></a>
+                <a href="#" class="text-dark position-relative">
+                    <i class="bi bi-bag fs-5"></i>
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative d-flex align-items-center">
+        <div class="container-fluid px-4 z-2 position-relative">
+            <div class="row">
+                <div class="col-md-6 text-white ps-md-5">
+                    <h1 class="display-3 fw-bold text-uppercase hero-title" style="letter-spacing: 1px;">Tetra HQ<br>ile Tanışın</h1>
+                    <p class="mt-3 fs-5 opacity-75">Taze kavrulmuş enfes kahveler ve sanat dolu bir ortam.</p>
+                </div>
+            </div>
+        </div>
+        <div class="overlay position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-25"></div>
+    </section>
+
+    <!-- Featured Grid Section -->
+    <section class="py-5 bg-white">
+        <div class="container-fluid px-4 py-4">
+            <div class="row g-4 featured-grid">
+                <!-- Large Left Item -->
+                <div class="col-lg-8">
+                    <div class="featured-card position-relative overflow-hidden w-100 h-100">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" alt="Kafeler" class="w-100 h-100 object-fit-cover">
+                        <div class="card-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-5">
+                            <h2 class="text-white fw-bold mb-2">KAFELERİMİZ</h2>
+                            <a href="#" class="text-white text-decoration-underline text-uppercase fw-semibold" style="letter-spacing: 1px;">Hemen Bul</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Stacked Items -->
+                <div class="col-lg-4 d-flex flex-column gap-4">
+                    <!-- Top Right -->
+                    <div class="featured-card position-relative overflow-hidden w-100 flex-grow-1">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80" alt="Playlist" class="w-100 h-100 object-fit-cover">
+                        <div class="card-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4">
+                            <h3 class="text-white fw-bold mb-1 fs-4">TETRA'DAN SPOTIFY PLAYLISTLERİ</h3>
+                            <a href="#" class="text-white text-decoration-underline text-uppercase fw-semibold font-sm">Hemen Dinle</a>
+                        </div>
+                    </div>
+                    <!-- Bottom Split -->
+                    <div class="row g-4 flex-grow-1">
+                        <div class="col-6">
+                            <div class="featured-card position-relative overflow-hidden w-100 h-100">
+                                <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=400&q=80" alt="Çekirdekler" class="w-100 h-100 object-fit-cover">
+                                <div class="card-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center text-center p-3">
+                                    <h4 class="text-white fw-bold fs-5 mb-0">Sezonunda Çekirdekler</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="featured-card position-relative overflow-hidden w-100 h-100">
+                                <div class="bg-dark text-white w-100 h-100 d-flex flex-column justify-content-center align-items-center p-4">
+                                    <h4 class="fw-bold fs-5 text-uppercase">Toptan Alım</h4>
+                                    <a href="#" class="text-white text-decoration-underline font-sm mt-2">Detaylı Bilgi</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Display Section (Yeni Hasat) -->
+    <section class="py-5 bg-light my-5 border-top border-bottom">
+        <div class="container-fluid px-lg-5">
+            <div class="row g-5 align-items-center">
+                <!-- Product Image -->
+                <div class="col-md-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=800&q=80" alt="Kahve Paketi" class="img-fluid border" style="max-height: 600px; object-fit: cover;">
+                </div>
+                <!-- Product Details -->
+                <div class="col-md-6 pe-lg-5">
+                    <span class="text-uppercase fw-bold text-muted" style="letter-spacing: 2px; font-size: 0.8rem;">Yeni Hasat</span>
+                    <h2 class="display-5 fw-bold text-uppercase mt-2 mb-4">Acme Espresso Harmanı</h2>
+                    <p class="fs-5 fw-semibold mb-4">540,00₺</p>
+                    <p class="text-muted mb-5">Kahvenin en saf hali. Dengeli, hafif meyvemsi ve çikolata notaları ile her yudumda kusursuz bir deneyim.</p>
+
+                    <!-- Form -->
+                    <form>
+                        <!-- Gramaj -->
+                        <div class="mb-4">
+                            <label class="form-label text-uppercase fw-semibold" style="letter-spacing: 1px; font-size: 0.85rem;">Gramaj</label>
+                            <div class="d-flex gap-3 mt-2">
+                                <input type="radio" class="btn-check" name="gramaj" id="g250" checked>
+                                <label class="btn btn-outline-dark rounded-0 px-4 py-2" for="g250">250GR</label>
+
+                                <input type="radio" class="btn-check" name="gramaj" id="g500">
+                                <label class="btn btn-outline-dark rounded-0 px-4 py-2" for="g500">500GR</label>
+                                
+                                <input type="radio" class="btn-check" name="gramaj" id="g25">
+                                <label class="btn btn-outline-dark rounded-0 px-4 py-2" for="g25">2.5KG</label>
+                            </div>
+                        </div>
+
+                        <!-- Öğütme -->
+                        <div class="mb-5">
+                            <label class="form-label text-uppercase fw-semibold" style="letter-spacing: 1px; font-size: 0.85rem;">Öğütme Şekli</label>
+                            <div class="row g-2 mt-1 grind-grid">
+                                <div class="col-4">
+                                    <input type="radio" class="btn-check" name="ogutme" id="cekirdek" checked>
+                                    <label class="btn btn-outline-dark rounded-0 w-100 text-uppercase font-sm" for="cekirdek">Çekirdek</label>
+                                </div>
+                                <div class="col-4">
+                                    <input type="radio" class="btn-check" name="ogutme" id="v60">
+                                    <label class="btn btn-outline-dark rounded-0 w-100 text-uppercase font-sm" for="v60">V60</label>
+                                </div>
+                                <div class="col-4">
+                                    <input type="radio" class="btn-check" name="ogutme" id="chemex">
+                                    <label class="btn btn-outline-dark rounded-0 w-100 text-uppercase font-sm" for="chemex">Chemex</label>
+                                </div>
+                                <div class="col-4">
+                                    <input type="radio" class="btn-check" name="ogutme" id="french">
+                                    <label class="btn btn-outline-dark rounded-0 w-100 text-uppercase font-sm" for="french">French Press</label>
+                                </div>
+                                <div class="col-4">
+                                    <input type="radio" class="btn-check" name="ogutme" id="espresso">
+                                    <label class="btn btn-outline-dark rounded-0 w-100 text-uppercase font-sm" for="espresso">Espresso</label>
+                                </div>
+                                <div class="col-4">
+                                    <input type="radio" class="btn-check" name="ogutme" id="moka">
+                                    <label class="btn btn-outline-dark rounded-0 w-100 text-uppercase font-sm" for="moka">Moka Pot</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn btn-dark w-100 rounded-0 py-3 text-uppercase fw-bold mt-2" style="letter-spacing: 1.5px;">Sepete Ekle</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Area -->
+    <footer class="footer-dark bg-dark text-white pt-5 pb-4 mt-5">
+        <div class="container-fluid px-lg-5">
+            <div class="row g-5 border-bottom border-secondary pb-5">
+                <!-- Branding/Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-uppercase fw-bold mb-4" style="letter-spacing: 2px;">Tetraco.</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 opacity-75">
+                        <li><a href="#" class="text-white text-decoration-none">Hakkımızda</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Kariyer</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Kafeler</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">İletişim</a></li>
+                    </ul>
+                </div>
+                <!-- Legal -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-uppercase fw-bold mb-4" style="letter-spacing: 2px;">Yasal</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 opacity-75">
+                        <li><a href="#" class="text-white text-decoration-none">Mesafeli Satış Sözleşmesi</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">KVKK & Gizlilik</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">İade Şartları</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Sık Sorulan Sorular</a></li>
+                    </ul>
+                </div>
+                <!-- Newsletter -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-uppercase fw-bold mb-4" style="letter-spacing: 2px;">Arayı Açmayın</h5>
+                    <p class="opacity-75 mb-4">Tüm yeniliklerden, sadece e-posta abonelerimize özel indirimlerden ve kavurduğumuz yeni kahvelerden anında haberdar olun.</p>
+                    <div class="input-group newsletter-input">
+                        <input type="email" class="form-control bg-transparent text-white border-bottom border-light border-0 border-bottom-1 rounded-0 shadow-none px-0" placeholder="E-posta adresiniz">
+                        <button class="btn btn-link text-white text-decoration-none border-bottom border-light rounded-0 px-2" type="button">
+                            <i class="bi bi-arrow-right fs-4"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- Graphic/Icon -->
+                <div class="col-lg-2 d-flex justify-content-lg-end align-items-center mt-5 mt-lg-0">
+                    <div class="d-flex align-items-center justify-content-center bg-white rounded-circle" style="width: 80px; height: 80px;">
+                        <i class="bi bi-cup-hot-fill text-dark fs-1"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="row pt-4 text-center text-lg-start">
+                <div class="col-md-6 opacity-50">
+                    <p class="mb-0 font-sm">&copy; 2024 Tetra Roasting Co. Tüm hakları saklıdır.</p>
+                </div>
+                <div class="col-md-6 text-lg-end opacity-50">
+                    <a href="#" class="text-white text-decoration-none me-3"><i class="bi bi-instagram fs-5"></i></a>
+                    <a href="#" class="text-white text-decoration-none"><i class="bi bi-twitter-x fs-5"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

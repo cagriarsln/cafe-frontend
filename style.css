@@ -1,0 +1,127 @@
+/* Base Styles */
+:root {
+    --brand-dark-green: #1A3C34;
+    --brand-dark: #1c1c1c;
+    --brand-light: #f8f9fa;
+}
+
+body {
+    font-family: 'Archivo', sans-serif;
+    color: var(--brand-dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+.promotion-bar {
+    background-color: var(--brand-dark-green);
+}
+
+.font-sm {
+    font-size: 0.85rem;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: 700;
+}
+.nav-link {
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    position: relative;
+    padding-bottom: 5px;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: currentColor;
+    transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 85vh;
+    background-image: url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.hero-title {
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+/* Featured Grid */
+.featured-grid {
+    min-height: 700px;
+}
+.featured-card {
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.featured-card img {
+    transition: transform 0.6s ease;
+}
+.featured-card:hover img {
+    transform: scale(1.05);
+}
+.card-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0) 60%);
+}
+
+/* Fix grid heights */
+.featured-card.flex-grow-1 {
+    min-height: 330px;
+}
+.row.flex-grow-1 .featured-card {
+    min-height: 330px;
+}
+
+/* Custom Radios for Gramaj and Öğütme */
+.btn-check:checked + .btn-outline-dark {
+    background-color: var(--brand-dark);
+    color: white;
+    border-color: var(--brand-dark);
+}
+.btn-outline-dark:hover {
+    background-color: #333;
+    color: white;
+}
+
+/* Grind Options Grid */
+.grind-grid .btn {
+    padding: 1rem 0;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Product Section adjustments */
+.border-top {
+    border-top: 1px solid #e9ecef !important;
+}
+.border-bottom {
+    border-bottom: 1px solid #e9ecef !important;
+}
+
+/* Newsletter Input */
+.newsletter-input input:focus {
+    box-shadow: none;
+    border-color: white !important;
+    color: white;
+}
+.newsletter-input input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+.newsletter-input .btn:hover i {
+    transform: translateX(4px);
+    transition: transform 0.2s ease;
+}
